@@ -1,4 +1,4 @@
-AI, Data & Backend Software Engineer · BS Data Science @ FAST-NUCES, Islamabad  
+AI, Data & Backend Software Engineer · BS Data Science @ FAST-NUCES, Islamabad · [LinkedIn](https://www.linkedin.com/in/umair-zahid-butt-320648285/)  
 Building production APIs, distributed ML & computer vision pipelines, data systems, and verifiable AI tooling.
 
 #### Featured Projects
